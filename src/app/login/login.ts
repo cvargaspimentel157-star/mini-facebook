@@ -1,24 +1,29 @@
 import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule, NgForm } from '@angular/forms';
 import { Router } from '@angular/router';
+import { AuthService } from '../services/auth.service'; 
 
 @Component({
   selector: 'app-login',
-  templateUrl: './login.html',
-  styleUrls: ['./login.css']
+  standalone: true,
+  imports: [CommonModule, FormsModule],
+  templateUrl: './login.component.html',
+  styleUrls: ['./login.component.css']
 })
 export class LoginComponent {
-  username: string = '';
-  password: string = '';
+  usuario = '';
+  password = '';
 
-  constructor(private router: Router) {}
+  constructor(private authService: AuthService, private router: Router) {}
 
-  login() {
-    if (this.username && this.password) {
-      // Aquí iría la lógica real de autenticación
-      console.log('Usuario logueado:', this.username);
-      this.router.navigate(['/timeline']);
+  onLogin(loginForm: NgForm) {
+    if (!loginForm.valid) return;
+
+    if (this.authService.login(this.usuario, this.password)) {
+      this.router.navigate(['/billet']);
     } else {
-      alert('Por favor ingrese usuario y contraseña');
+      alert('Usuario o contraseña incorrectos');
     }
   }
 }
