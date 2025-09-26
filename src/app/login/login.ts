@@ -1,12 +1,11 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { FormsModule, NgForm } from '@angular/forms';
 import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-login',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [FormsModule],
   templateUrl: './login.html',
   styleUrls: ['./login.css']
 })
@@ -22,7 +21,7 @@ export class LoginComponent {
     
     if (this.usuario === 'cesar' && this.password === '12345') {
       console.log('Login correcto ');
-      this.router.navigate(['/timeline']);
+      this.router.navigate(['/home']);
     } else {
       alert('Usuario o contraseña incorrectos ');
     }
