@@ -3,7 +3,6 @@ import { CommonModule } from '@angular/common';
 import { FormsModule, NgForm } from '@angular/forms';
 import { Router } from '@angular/router';
 
-
 @Component({
   selector: 'app-login',
   standalone: true,
@@ -15,17 +14,17 @@ export class LoginComponent {
   usuario = '';
   password = '';
 
-  
+  constructor(private router: Router) {}
 
-   onLogin(loginForm: NgForm) {
-  if (!loginForm.valid) return;
+  onLogin(loginForm: NgForm) {
+    if (!loginForm.valid) return;
 
-  if (this.usuario === 'admin' && this.password === '12345') {
-    this.router.navigate(['/billet']);
-  } else {
-    alert('Usuario o contraseña incorrectos');
+    
+    if (this.usuario === 'cesar' && this.password === '12345') {
+      console.log('Login correcto ');
+      this.router.navigate(['/billet']);
+    } else {
+      alert('Usuario o contraseña incorrectos ');
+    }
   }
-}
-
- 
 }
