@@ -1,0 +1,43 @@
+.timeline-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+
+.nueva-publicacion {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.nueva-publicacion textarea {
+  resize: none;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+.nueva-publicacion button {
+  align-self: flex-end;
+  padding: 8px 15px;
+  background: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.post {
+  background: white;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.post strong {
+  color: #1877f2;
+}
