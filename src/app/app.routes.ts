@@ -1,11 +1,11 @@
 import { Routes } from '@angular/router';
-import { LoginComponent } from './login/login.component';
-import { TimelineComponent } from './timeline/timeline.component';
-import { PerfilComponent } from './perfil/perfil.component';
+import { LoginComponent } from './login/login';
+import { Timeline } from './timeline/timeline';
+import { Perfil } from './perfil/perfil';
 
 export const routes: Routes = [
   { path: '', component: LoginComponent },
-  { path: 'timeline', component: TimelineComponent },
-  { path: 'perfil/:id', component: PerfilComponent },
+  { path: 'timeline', component: Timeline },
+  { path: 'perfil/:id', component: Perfil },
 ];
 
