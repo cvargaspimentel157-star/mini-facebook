@@ -22,7 +22,7 @@ export class LoginComponent {
     
     if (this.usuario === 'cesar' && this.password === '12345') {
       console.log('Login correcto ');
-      this.router.navigate(['/billet']);
+      this.router.navigate(['/timeline']);
     } else {
       alert('Usuario o contraseña incorrectos ');
     }
