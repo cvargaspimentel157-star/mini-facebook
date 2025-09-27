@@ -1,11 +1,15 @@
 import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-perfil',
-  imports: [],
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './perfil.html',
-  styleUrl: './perfil.css'
+  styleUrls: ['./perfil.css']
 })
-export class Perfil {
-
+export class PerfilComponent {
+  nombre = 'Usuario Ejemplo';
+  descripcion = 'Aquí puedes escribir una pequeña biografía o descripción.';
+  imagenPerfil = 'assets/perfil-ejemplo.jpg'; // Puedes cambiarla luego
 }

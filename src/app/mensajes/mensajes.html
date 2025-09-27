@@ -1,1 +1,14 @@
-<p>mensajes works!</p>
+<div class="mensajes-container">
+  <h2>Mensajes</h2>
+
+  <div class="mensaje" *ngFor="let msg of mensajes">
+    <strong>{{ msg.de }}</strong>
+    <p>{{ msg.contenido }}</p>
+    <small>{{ msg.fecha | date:'short' }}</small>
+  </div>
+
+  <div class="nuevo-mensaje">
+    <textarea [(ngModel)]="nuevoMensaje" placeholder="Escribe un mensaje..."></textarea>
+    <button (click)="enviarMensaje()">Enviar</button>
+  </div>
+</div>

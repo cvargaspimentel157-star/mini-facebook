@@ -1,16 +1,30 @@
 <div class="timeline-container">
   <h2>Noticias nuevas</h2>
 
-
   <div class="nueva-publicacion">
     <textarea [(ngModel)]="nuevoPost" placeholder="¿Qué estás pensando?"></textarea>
     <button (click)="agregarPost()">Publicar</button>
   </div>
 
- 
   <div *ngFor="let post of posts" class="post">
     <strong>{{ post.usuario }}</strong>
     <p>{{ post.contenido }}</p>
     <small>{{ post.fecha | date:'short' }}</small>
+
+    <div class="acciones">
+      <button (click)="darLike(post)">👍 Like ({{ post.likes }})</button>
+    </div>
+
+    <div class="comentarios">
+      <div *ngFor="let comentario of post.comentarios" class="comentario">
+        <p>- {{ comentario }}</p>
+      </div>
+
+      <input
+        [(ngModel)]="nuevoComentario"
+        placeholder="Escribe un comentario..."
+      />
+      <button (click)="agregarComentario(post)">Comentar</button>
+    </div>
   </div>
 </div>

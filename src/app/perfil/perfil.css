@@ -1,0 +1,27 @@
+.perfil-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f2f2f2;
+}
+
+.perfil-header {
+  text-align: center;
+}
+
+.perfil-header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.perfil-info {
+  margin-top: 20px;
+}
+
+.perfil-info h3 {
+  margin-bottom: 10px;
+}

@@ -1,1 +1,9 @@
-<p>amigos works!</p>
+<div class="amigos-container">
+  <h2>Mis Amigos</h2>
+
+  <<div class="amigo-card" *ngFor="let amigo of amigos">
+    <img [src]="amigo.imagen" alt="Foto">
+    <p>{{ amigo.nombre }}</p>
+</div>
+
+</div>
